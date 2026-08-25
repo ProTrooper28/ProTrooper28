@@ -1,8 +1,7 @@
-````markdown
 <div align="center">
 
 <a href="https://capsule-render.vercel.app/">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:312E81,50:5B21B6,100:7C3AED&text=TARANPREET%20SINGH&fontColor=FFFFFF&fontSize=42&fontAlignY=38&desc=Software%20Engineer%20%7C%20AI%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:312E81,50:5B21B6,100:7C3AED&text=TARANPREET%20SINGH&fontColor=FFFFFF&fontSize=42&fontAlignY=38&desc=Software%20Developer%20%7C%20AI%20%7C%20Full%20Stack&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
 </a>
 
 <a href="https://readme-typing-svg.demolab.com/">
@@ -11,31 +10,31 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/B.Tech%20CSE-2025--2029-6366F1?style=for-the-badge&logo=academia&logoColor=white"/>
-<img src="https://img.shields.io/badge/MAIT-Delhi-4F46E5?style=for-the-badge&logo=googlemaps&logoColor=white"/>
+<img src="https://img.shields.io/badge/B.Tech%20CSE-2025--2029-6366F1?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/MAIT-Delhi-4F46E5?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Student%20Developer-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Delhi%2C%20India-312E81?style=for-the-badge&logo=googlemaps&logoColor=white"/>
+<img src="https://img.shields.io/badge/Delhi%2C%20India-312E81?style=for-the-badge"/>
 
 <br/><br/>
 
-<a href="https://www.linkedin.com/in/taranpreet3112/">
+<a href="https://taran-portfolio.vercel.app">
 <img src="https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 <a href="https://www.linkedin.com/in/taranpreet3112/">
 <img src="https://img.shields.io/badge/LinkedIn-4F46E5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="mailto:">
+<a href="mailto:taranjasleen35@gmail.com">
 <img src="https://img.shields.io/badge/Email-5B21B6?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-<a href="https://github.com/">
+<a href="https://github.com/ProTrooper28">
 <img src="https://img.shields.io/badge/GitHub-312E81?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=TaranpreetSingh&style=for-the-badge&color=6D28D9&label=PROFILE+VIEWS"/>
-<img src="https://img.shields.io/github/followers/TaranpreetSingh?style=for-the-badge&color=4F46E5&label=FOLLOWERS"/>
-<img src="https://img.shields.io/github/stars/TaranpreetSingh?style=for-the-badge&color=7C3AED&label=STARS"/>
+<img src="https://komarev.com/ghpvc/?username=ProTrooper28&style=for-the-badge&color=6D28D9&label=PROFILE+VIEWS"/>
+<img src="https://img.shields.io/github/followers/ProTrooper28?style=for-the-badge&color=4F46E5&label=FOLLOWERS"/>
+<img src="https://img.shields.io/github/stars/ProTrooper28?style=for-the-badge&color=7C3AED&label=STARS"/>
 
 </div>
 
@@ -43,19 +42,19 @@
 
 ## About
 
-I am a second year B.Tech Computer Science student at **Maharaja Agrasen Institute of Technology**, focused on building practical software and AI powered products.
+I'm a B.Tech Computer Science student at **Maharaja Agrasen Institute of Technology, Delhi**, focused on building practical software products with a strong interest in **full stack development, AI and product engineering**.
 
-My current focus is **full stack development, AI integration, product engineering and problem solving**. I enjoy taking an idea from a rough concept to a working prototype, especially under hackathon constraints where engineering decisions have to be made quickly.
+I enjoy taking ideas from a rough concept to a working product, especially in hackathons where the team has to design, build, debug and ship under tight deadlines.
 
-I work primarily with **JavaScript, React, Node.js, Express and MongoDB**, while continuously improving my foundations in **C++ and DSA**.
+Currently working with **JavaScript, React, Node.js, Express and MongoDB**, while strengthening my foundations in **C++ and Data Structures & Algorithms**.
 
-I am particularly interested in building products where AI solves a real problem rather than being added as a superficial feature.
+I'm particularly interested in AI applications where the technology solves an actual user problem instead of simply being added as a feature.
 
 ### Open To
 
 - Software Engineering Internships
 - Full Stack Development
-- AI / ML Engineering opportunities
+- AI Engineering opportunities
 - Hackathons and technical collaborations
 - Open source contributions
 - Product focused engineering projects
@@ -94,13 +93,13 @@ I am particularly interested in building products where AI solves a real problem
 
 | Domain | Proficiency | Details |
 |---|---|---|
-| Generative AI | Intermediate | Integrating LLMs into practical web applications and product workflows |
-| AI Product Development | Intermediate | Designing AI features around real user problems rather than standalone models |
-| AI Assistants | Intermediate | Voice enabled assistants, conversational interfaces and contextual workflows |
-| AI APIs | Intermediate | Working with hosted AI APIs and integrating model capabilities into applications |
-| Adaptive Systems | Developing | Exploring personalization and performance based recommendation systems |
-| Computer Vision | Developing | Exposure through AI and hackathon based product development |
-| Prompt Engineering | Intermediate | Structured prompting for development, product prototyping and AI workflows |
+| Generative AI | Intermediate | Integrating AI APIs into practical web applications |
+| AI Product Development | Intermediate | Designing AI features around real user workflows |
+| AI Assistants | Intermediate | Building conversational and voice enabled assistant concepts |
+| AI APIs | Intermediate | Integrating hosted AI models into full stack applications |
+| Adaptive Systems | Developing | Exploring performance based personalization and recommendation |
+| Computer Vision | Developing | Exposure through AI focused hackathon projects |
+| Prompt Engineering | Intermediate | Using structured prompts for development and product prototyping |
 
 ---
 
@@ -111,18 +110,18 @@ I am particularly interested in building products where AI solves a real problem
 
 ### AI Powered Personal Safety Platform
 
-An AI based safety platform designed around rapid assistance during emergency situations.
+An AI based safety platform designed to provide quick assistance during emergency situations.
 
 | Category | Details |
 |---|---|
 | **Stack** | React, Node.js, Express, MongoDB, AI APIs |
-| **Scale** | Hackathon prototype |
-| **Performance** | Designed for fast access to SOS and emergency workflows |
+| **Scale** | Hackathon project |
+| **Performance** | Designed around quick access to emergency workflows |
 | **Security** | Trusted contacts and controlled access to sensitive information |
-| **Impact** | Combines AI assistance, emergency support and location based help |
-| **Repository** | [GitHub](https://github.com/) |
+| **Impact** | Combines AI assistance, SOS functionality and location based support |
+| **Repository** | [GitHub Profile](https://github.com/ProTrooper28?tab=repositories) |
 
-The platform combines an AI safety assistant with SOS functionality, trusted contacts, location sharing and nearby emergency resources.
+Core features include an AI voice assistant, SOS functionality, trusted contacts, nearby emergency resources, multilingual interaction and offline oriented workflows.
 
 </details>
 
@@ -131,18 +130,18 @@ The platform combines an AI safety assistant with SOS functionality, trusted con
 
 ### AI Powered Crop & Soil Health Platform
 
-A technology focused solution for assisting farmers with crop health, soil information and agricultural decision making.
+An AI based platform focused on helping users understand crop health, soil conditions and agricultural information.
 
 | Category | Details |
 |---|---|
 | **Stack** | React, Node.js, AI APIs, Weather APIs |
-| **Scale** | Hackathon prototype |
-| **Performance** | Designed around fast crop and soil assistance workflows |
+| **Scale** | Hackathon project |
+| **Performance** | Designed around quick crop and soil assistance workflows |
 | **Security** | API based architecture with controlled data access |
 | **Impact** | Makes agricultural information more accessible through AI and voice |
-| **Repository** | [GitHub](https://github.com/) |
+| **Repository** | [GitHub Profile](https://github.com/ProTrooper28?tab=repositories) |
 
-Core features include crop disease detection, soil health assistance, weather information and a multilingual voice assistant.
+Features include crop disease detection, soil health assistance, weather information and a multilingual voice assistant.
 
 </details>
 
@@ -160,29 +159,29 @@ A campus focused platform designed to make short term rental and sharing of usef
 | **Performance** | REST based architecture for rental workflows |
 | **Security** | Authentication and controlled user access |
 | **Impact** | Encourages affordable sharing of resources within a campus |
-| **Repository** | [GitHub](https://github.com/) |
+| **Repository** | [GitHub Profile](https://github.com/ProTrooper28?tab=repositories) |
 
-The project focuses on building a practical marketplace style experience with listings, rentals, user accounts and membership concepts.
+The project focuses on listings, rentals, user accounts and membership based product concepts.
 
 </details>
 
 <details>
-<summary><strong>The Crease</strong></summary>
+<summary><strong>Pramaan AI</strong></summary>
 
-### Cricket XI Builder
+### AI Credibility Assistant
 
-An interactive cricket product where users can build their own XI and receive player based ratings.
+An AI powered concept focused on helping users assess the credibility and context of information while communicating online.
 
 | Category | Details |
 |---|---|
-| **Stack** | Python, JavaScript, Web APIs |
-| **Scale** | Personal project |
-| **Performance** | Data driven player evaluation workflow |
-| **Security** | Public data oriented application |
-| **Impact** | Combines cricket analytics with an interactive product experience |
-| **Repository** | [GitHub](https://github.com/) |
+| **Stack** | React, JavaScript, AI APIs |
+| **Scale** | Hackathon project |
+| **Performance** | Designed for quick contextual analysis |
+| **Security** | Designed around controlled processing of user supplied content |
+| **Impact** | Helps users evaluate potentially misleading or questionable information |
+| **Repository** | [GitHub Profile](https://github.com/ProTrooper28?tab=repositories) |
 
-The project explores how structured cricket data can be transformed into an interactive product rather than simply presenting raw statistics.
+The concept explores a lightweight assistant experience similar to a writing and credibility layer integrated into existing communication workflows.
 
 </details>
 
@@ -192,19 +191,20 @@ The project explores how structured cricket data can be transformed into an inte
 
 ### Student Developer & Hackathon Builder
 
-**Independent / Hackathon Projects**  
+**Independent Projects & Hackathons**  
 **2025 – Present**
 
-Focused on building software prototypes across AI, full stack development, healthcare, agriculture, safety and productivity domains.
+Focused on building software prototypes across AI, full stack development, safety, agriculture, productivity and other real world problem domains.
 
-- Developed multiple full stack prototypes under strict hackathon timelines
-- Worked with React based frontend architectures
+- Built multiple full stack prototypes under strict hackathon timelines
+- Developed React based frontend applications
 - Built backend APIs using Node.js and Express
-- Integrated MongoDB and Firebase based data workflows
+- Worked with MongoDB and Firebase based data workflows
 - Integrated AI APIs into practical product features
-- Worked on multilingual and voice enabled interfaces
-- Collaborated with teammates during rapid ideation, development and debugging
-- Iterated on products based on judging requirements and user workflows
+- Built multilingual and voice enabled application concepts
+- Collaborated with teammates through rapid ideation, development and debugging
+- Iterated on products based on problem statements and judging requirements
+- Participated in multiple hackathons and reached several final rounds
 
 **Skills:** `React` `JavaScript` `Node.js` `Express` `MongoDB` `Firebase` `AI APIs` `Git` `GitHub`
 
@@ -216,11 +216,11 @@ Focused on building software prototypes across AI, full stack development, healt
 
 | Recognition | Details |
 |---|---|
-| **Hackathon Finalist** | Selected for multiple hackathon final rounds across 2025–2026 |
-| **Adobe University Hackathon** | Selected for Round 2 of the Adobe University Hackathon |
-| **Hackathon Experience** | Participated in numerous technical hackathons across AI, software and product domains |
-| **Competitive Programming** | Building consistency with DSA and problem solving in C++ |
-| **100 Days LeetCode** | Completed the LeetCode 100 Days consistency milestone |
+| **Hackathon Finalist** | Reached multiple hackathon final rounds across 2025–2026 |
+| **Adobe Hackathon** | Selected for the next round through the Adobe hackathon case study round |
+| **Multiple Final Rounds** | Reached three hackathon finals scheduled on the same day |
+| **Hackathon Experience** | Built and presented multiple technical prototypes under time constraints |
+| **Technical Growth** | Progressively expanding from frontend development into full stack and AI engineering |
 
 </div>
 
@@ -228,29 +228,7 @@ Focused on building software prototypes across AI, full stack development, healt
 
 ## Certifications
 
-### AWS
-
-<a href="https://aws.amazon.com/certification/">
-<img src="https://img.shields.io/badge/AWS-Certification-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-</a>
-
-### Oracle
-
-<a href="https://education.oracle.com/oracle-certification/">
-<img src="https://img.shields.io/badge/Oracle-Certification-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
-</a>
-
-### NPTEL
-
-<a href="https://nptel.ac.in/">
-<img src="https://img.shields.io/badge/NPTEL-Certification-5B21B6?style=for-the-badge"/>
-</a>
-
-### Cisco
-
-<a href="https://www.cisco.com/site/us/en/learn/training-certifications/certifications/index.html">
-<img src="https://img.shields.io/badge/Cisco-Certification-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white"/>
-</a>
+Currently building my certification portfolio alongside practical project experience.
 
 ---
 
@@ -258,20 +236,8 @@ Focused on building software prototypes across AI, full stack development, healt
 
 <div align="center">
 
-<a href="https://leetcode.com/">
+<a href="https://leetcode.com/u/ProTrooper28/">
 <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
-</a>
-
-<a href="https://www.geeksforgeeks.org/">
-<img src="https://img.shields.io/badge/GeeksforGeeks-0F9D58?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
-</a>
-
-<a href="https://www.hackerrank.com/">
-<img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/>
-</a>
-
-<a href="https://www.codechef.com/">
-<img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
 </a>
 
 </div>
@@ -282,13 +248,13 @@ Focused on building software prototypes across AI, full stack development, healt
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=TaranpreetSingh&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C4B5FD&ring_color=7C3AED&count_private=true" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api?username=ProTrooper28&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C4B5FD&ring_color=7C3AED&count_private=true" height="180"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=TaranpreetSingh&hide_border=true&background=0D1117&ring=7C3AED&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=C4B5FD&dates=94A3B8" height="180"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=ProTrooper28&hide_border=true&background=0D1117&ring=7C3AED&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=C4B5FD&dates=94A3B8" height="180"/>
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TaranpreetSingh&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C4B5FD&langs_count=8" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ProTrooper28&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C4B5FD&langs_count=8" height="180"/>
 
 </div>
 
@@ -298,7 +264,7 @@ Focused on building software prototypes across AI, full stack development, healt
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=TaranpreetSingh&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=6"/>
+<img src="https://github-profile-trophy.vercel.app/?username=ProTrooper28&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=6"/>
 
 </div>
 
@@ -308,7 +274,7 @@ Focused on building software prototypes across AI, full stack development, healt
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=TaranpreetSingh&bg_color=0D1117&color=C4B5FD&line=7C3AED&point=A78BFA&area=true&hide_border=true" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ProTrooper28&bg_color=0D1117&color=C4B5FD&line=7C3AED&point=A78BFA&area=true&hide_border=true" width="100%"/>
 
 </div>
 
@@ -318,7 +284,7 @@ Focused on building software prototypes across AI, full stack development, healt
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/TaranpreetSingh/TaranpreetSingh/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
+<img src="https://raw.githubusercontent.com/ProTrooper28/ProTrooper28/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
 
 </div>
 
@@ -353,43 +319,3 @@ Open To:
   - AI Engineering
   - Hackathons
   - Open Source Collaboration
-````
-
----
-
-## Connect
-
-<div align="center">
-
-<a href="mailto:">
-<img src="https://img.shields.io/badge/Gmail-7C3AED?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/taranpreet3112/">
-<img src="https://img.shields.io/badge/LinkedIn-4F46E5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/">
-<img src="https://img.shields.io/badge/GitHub-312E81?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/taranpreet3112/">
-<img src="https://img.shields.io/badge/Portfolio-5B21B6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-> Build useful things. Understand what you build. Keep getting better.
-
-<br/>
-
-<a href="https://capsule-render.vercel.app/">
-  <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:312E81,50:5B21B6,100:7C3AED" width="100%"/>
-</a>
-
-</div>
-```
